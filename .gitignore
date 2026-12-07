@@ -1,0 +1,8 @@
+canteen.db
+__pycache__/
+.pytest_cache/
+data/*.csv
+.venv/
+venv/
+.env
+
